@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "682967317420",
+    "firebase_url": "https://app-veterinaria-e6ab8-default-rtdb.firebaseio.com",
+    "project_id": "app-veterinaria-e6ab8",
+    "storage_bucket": "app-veterinaria-e6ab8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:682967317420:android:e23039edf7a825b608d809",
+        "android_client_info": {
+          "package_name": "com.example.app_11"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlfey_xgdk9pkhya78JLn0wqrb27MXYck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
